@@ -1,14 +1,24 @@
 package org.example.repository;
 
+
 import lombok.extern.slf4j.Slf4j;
-import org.example.dto.ResponseUser;
 import org.example.utilita_hibernate.HibernateUtilita;
 import org.example.entity.User;
 import org.hibernate.Session;
+import org.hibernate.SessionFactory;
 import org.hibernate.Transaction;
 
 @Slf4j
 public class UserRepository {
+
+
+    public UserRepository(SessionFactory sessionFactory) {
+    }
+
+    public UserRepository() {
+    }
+
+
 
     public User saveUser(User user) {
         Session session = HibernateUtilita.getSession();
