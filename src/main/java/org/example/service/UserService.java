@@ -40,5 +40,6 @@ public class UserService {
         User user2 = userRepository.updateUser(id,user1);
         RequestUser requestUser = userMapperDTO.UserMapRequest(user2);
         return requestUser;
+
     }
 }
