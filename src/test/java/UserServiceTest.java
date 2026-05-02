@@ -98,5 +98,6 @@ public class UserServiceTest {
         verify(userRepository).updateUser(any(), any());
         verify(userMapperDTO).UserMapRequest(any());
 
+
     }
 }
